@@ -9,7 +9,7 @@ fetch("./data/program.json")
     document.querySelector("#people-list").innerHTML = people
       .map(person => `
         <div class="col-md-4">
-          <div class="card">
+          <div class="card h-100">
             <div class="card-body">
                 <img src="${person.photo}" class="card-img" alt="${person.alt}">
                 <p class="card-subtitle text-secondary mt-1">${person.role}</p>
